@@ -1,0 +1,53 @@
+﻿@model IEnumerable<hospitalarioOcaña.Models.Entidades.CitasModel>
+@{
+    ViewData["Title"] = "Lista de Citas";
+}
+
+<h1>Lista de Citas</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Nueva Cita</a>
+</p>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"]
+    </div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["Error"]
+    </div>
+}
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Paciente</th>
+            <th>Doctor</th>
+            <th>Fecha Cita</th>
+            <th>Motivo</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var cita in Model)
+        {
+            <tr>
+                <td>@cita.Paciente?.Nombre @cita.Paciente?.Apellido</td>
+                <td>@cita.Doctor?.Nombre @cita.Doctor?.Apellido</td>
+                <td>@cita.FechaCita.ToString("dd/MM/yyyy")</td>
+                <td>@cita.Motivo</td>
+                <td>@cita.Estado</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@cita.CitasId" class="btn btn-sm btn-warning">Editar</a>
+                    <a asp-action="Delete" asp-route-id="@cita.CitasId" class="btn btn-sm btn-danger">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

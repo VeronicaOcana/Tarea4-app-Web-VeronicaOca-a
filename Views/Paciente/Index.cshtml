@@ -1,0 +1,45 @@
+﻿@model IEnumerable<hospitalarioOcaña.Models.Entidades.PacienteModel>
+
+@{
+    ViewData["Title"] = "Lista de Pacientes";
+
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h1>Lista de Pacientes</h1>
+<p>
+    <a asp-action="Nuevo" class="btn btn-primary">Crear Paciente</a>
+</p>
+
+<table class="table table-responsive table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>#</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Fecha nacimiento</th>
+            <th>Telefono</th>
+            <th>Opciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @{
+            int i = 1;
+        }
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@i</td>
+                <td>@Html.DisplayFor(modelItem => item.Nombre)</td>
+                <td>@Html.DisplayFor(modelItem => item.Apellido)</td>
+                <td>@Html.DisplayFor(modelItem => item.FechaNacimiento)</td>
+                <td>@Html.DisplayFor(modelItem => item.Telefono)</td>
+                <td>
+                    <a asp-action="Editar" asp-route-id="@item.PacienteId" class="btn btn-outline-success">Editar</a>
+                    <a asp-action="Eliminar" asp-route-id="@item.PacienteId" class="btn btn-outline-danger">Eliminar</a>
+                </td>
+            </tr>
+            i++;
+        }
+    </tbody>
+
+</table>
