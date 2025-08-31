@@ -6257,11 +6257,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\Examen Parcial1\\hospitalarioOcaña\\hospitalarioOcaña.csproj",
+      "projectUniqueName": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOcaña\\hospitalarioOcaña\\hospitalarioOcaña.csproj",
       "projectName": "hospitalarioOcaña",
-      "projectPath": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\Examen Parcial1\\hospitalarioOcaña\\hospitalarioOcaña.csproj",
+      "projectPath": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOcaña\\hospitalarioOcaña\\hospitalarioOcaña.csproj",
       "packagesPath": "C:\\Users\\SEVILLA\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\Examen Parcial1\\hospitalarioOcaña\\obj\\",
+      "outputPath": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOcaña\\hospitalarioOcaña\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

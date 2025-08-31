@@ -1,0 +1,86 @@
+﻿@model hospitalarioOcaña.Models.Entidades.CitasModel
+
+@{
+    ViewData["Title"] = "Crear Nueva Cita";
+}
+
+<h2>Crear Nueva Cita</h2>
+
+<form asp-action="Create" style="max-width: 500px;">
+    @Html.AntiForgeryToken()
+
+    <div asp-validation-summary="ModelOnly" style="color: red; margin-bottom: 15px;"></div>
+
+    <div style="margin-bottom: 15px;">
+        <label asp-for="PacienId" style="display: block; font-weight: bold;">Paciente *:</label>
+        <select asp-for="PacienId" asp-items="ViewBag.Pacientes" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;" required>
+            <option value="">-- Seleccione un paciente --</option>
+        </select>
+        <span asp-validation-for="PacienId" style="color: red;"></span>
+    </div>
+
+    <div style="margin-bottom: 15px;">
+        <label asp-for="DoctorId" style="display: block; font-weight: bold;">Doctor *:</label>
+        <select asp-for="DoctorId" asp-items="ViewBag.Doctores" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;" required>
+            <option value="">-- Seleccione un doctor --</option>
+        </select>
+        <span asp-validation-for="DoctorId" style="color: red;"></span>
+    </div>
+
+    <div style="margin-bottom: 15px;">
+        <label asp-for="FechaCita" style="display: block; font-weight: bold;">Fecha y Hora de Cita *:</label>
+        <input asp-for="FechaCita" type="datetime-local"
+               style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;"
+               required />
+        <span asp-validation-for="FechaCita" style="color: red;"></span>
+    </div>
+
+    <div style="margin-bottom: 15px;">
+        <label asp-for="Motivo" style="display: block; font-weight: bold;">Motivo:</label>
+        <textarea asp-for="Motivo" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; height: 80px;"></textarea>
+        <span asp-validation-for="Motivo" style="color: red;"></span>
+    </div>
+
+    <div style="margin-bottom: 20px;">
+        <label asp-for="Estado" style="display: block; font-weight: bold;">Estado:</label>
+        <select asp-for="Estado" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+            <option value="">-- Seleccione estado --</option>
+            <option value="Programada">Programada</option>
+            <option value="Confirmada">Confirmada</option>
+            <option value="Completada">Completada</option>
+            <option value="Cancelada">Cancelada</option>
+        </select>
+        <span asp-validation-for="Estado" style="color: red;"></span>
+    </div>
+
+    <div>
+        <input type="submit" value="Crear Cita"
+               style="background-color: #28a745; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; margin-right: 10px;" />
+        <a asp-action="Index"
+           style="padding: 10px 20px; background-color: #6c757d; color: white; text-decoration: none; border-radius: 4px; display: inline-block;">
+            Cancelar
+        </a>
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        // Establecer la fecha y hora mínima como la actual
+        document.addEventListener('DOMContentLoaded', function() {
+            var now = new Date();
+            // Ajustar para el formato datetime-local (quitar los segundos)
+            var localDateTime = now.toISOString().slice(0, 16);
+            document.getElementById('FechaCita').min = localDateTime;
+
+            // Establecer valor por defecto para estado si está vacío
+            var estadoSelect = document.getElementById('Estado');
+            if (estadoSelect.value === '') {
+                estadoSelect.value = 'Programada';
+            }
+        });
+    </script>
+}

@@ -24,6 +24,5 @@ namespace hospitalarioOcaña.Models.Entidades
         [StringLength(15, ErrorMessage = "El teléfono no puede exceder 15 caracteres")]
         public string Telefono { get; set; }
 
-        public virtual ICollection<CitasModel> Citas { get; set; }
     }
 }

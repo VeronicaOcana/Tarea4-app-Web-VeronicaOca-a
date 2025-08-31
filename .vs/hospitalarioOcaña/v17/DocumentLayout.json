@@ -3,15 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\Examen Parcial1\\hospitalarioOca\u00F1a\\Migrations\\20250823043518_migranoche1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|c:\\users\\sevilla\\desktop\\uniandes\\materias uniandes\\aplicaciones web\\evaluacion parcial1 final\\tarea4verooca\u00F1a\\hospitalariooca\u00F1a\\views\\citas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|solutionrelative:views\\citas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|c:\\users\\sevilla\\desktop\\uniandes\\materias uniandes\\aplicaciones web\\evaluacion parcial1 final\\tarea4verooca\u00F1a\\hospitalariooca\u00F1a\\data\\datosdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|solutionrelative:data\\datosdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|c:\\users\\sevilla\\desktop\\uniandes\\materias uniandes\\aplicaciones web\\evaluacion parcial1 final\\tarea4verooca\u00F1a\\hospitalariooca\u00F1a\\models\\entidades\\citasmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|solutionrelative:models\\entidades\\citasmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|c:\\users\\sevilla\\desktop\\uniandes\\materias uniandes\\aplicaciones web\\evaluacion parcial1 final\\tarea4verooca\u00F1a\\hospitalariooca\u00F1a\\migrations\\20250823043223_migranoche.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|solutionrelative:migrations\\20250823043223_migranoche.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|c:\\users\\sevilla\\desktop\\uniandes\\materias uniandes\\aplicaciones web\\evaluacion parcial1 final\\tarea4verooca\u00F1a\\hospitalariooca\u00F1a\\views\\citas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|solutionrelative:views\\citas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|c:\\users\\sevilla\\desktop\\uniandes\\materias uniandes\\aplicaciones web\\evaluacion parcial1 final\\tarea4verooca\u00F1a\\hospitalariooca\u00F1a\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC9F5CB1-8566-43C3-9535-97B2C33675A3}|hospitalarioOca\u00F1a.csproj|solutionrelative:controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,8 +25,8 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 406,
-          "SelectedChildIndex": -1,
+          "DockedHeight": 379,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,52 +39,63 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            }
-          ]
-        },
-        {
-          "DockedHeight": 354,
-          "SelectedChildIndex": 0,
-          "Children": [
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "20250823043518_migranoche1.cs",
-              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\Examen Parcial1\\hospitalarioOca\u00F1a\\Migrations\\20250823043518_migranoche1.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Examen Parcial1\\hospitalarioOca\u00F1a\\Migrations\\20250823043518_migranoche1.cs",
-              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\Examen Parcial1\\hospitalarioOca\u00F1a\\Migrations\\20250823043518_migranoche1.cs",
-              "RelativeToolTip": "..\\..\\..\\Examen Parcial1\\hospitalarioOca\u00F1a\\Migrations\\20250823043518_migranoche1.cs",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T04:35:18.886Z"
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Views\\Citas\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Citas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Views\\Citas\\Create.cshtml",
+              "RelativeToolTip": "Views\\Citas\\Create.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwD4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T20:44:22.415Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "DatosDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Data\\DatosDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\DatosDbContext.cs",
-              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Data\\DatosDbContext.cs",
-              "RelativeToolTip": "Data\\DatosDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "CitasModel.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Models\\Entidades\\CitasModel.cs",
+              "RelativeDocumentMoniker": "Models\\Entidades\\CitasModel.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Models\\Entidades\\CitasModel.cs",
+              "RelativeToolTip": "Models\\Entidades\\CitasModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowAsAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T04:34:09.434Z"
+              "WhenOpened": "2025-08-31T20:41:28.676Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "20250823043223_migranoche.cs",
-              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Migrations\\20250823043223_migranoche.cs",
-              "RelativeDocumentMoniker": "Migrations\\20250823043223_migranoche.cs",
-              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Migrations\\20250823043223_migranoche.cs",
-              "RelativeToolTip": "Migrations\\20250823043223_migranoche.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Views\\Citas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Citas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Views\\Citas\\Index.cshtml",
+              "RelativeToolTip": "Views\\Citas\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwDQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T20:34:05.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOca\u00F1a\\hospitalarioOca\u00F1a\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "Controllers\\CitasController.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAswOcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-23T04:32:23.846Z"
+              "WhenOpened": "2025-08-31T20:33:56.123Z",
+              "EditorCaption": ""
             }
           ]
         },
         {
-          "DockedHeight": 85,
+          "DockedHeight": 112,
           "SelectedChildIndex": -1,
           "Children": [
             {
@@ -88,7 +104,11 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }

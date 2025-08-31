@@ -31,7 +31,7 @@
                 <td>@i</td>
                 <td>@Html.DisplayFor(modelItem => item.Nombre)</td>
                 <td>@Html.DisplayFor(modelItem => item.Apellido)</td>
-                <td>@Html.DisplayFor(modelItem => item.Especialidad)</td>
+                <td>@item.Especialidad?.tipoEspecialidad</td>
                 <td>@Html.DisplayFor(modelItem => item.Telefono)</td>
                 <td>
                     <a asp-action="Editar" asp-route-id="@item.DoctorId" class="btn btn-outline-success">Editar</a>

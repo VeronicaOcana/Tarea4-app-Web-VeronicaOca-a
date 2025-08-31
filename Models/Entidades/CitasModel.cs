@@ -19,10 +19,17 @@ namespace hospitalarioOcaña.Models.Entidades
         [Display(Name = "Doctor")]
         [Required(ErrorMessage = "Debe seleccionar un doctor")]
         public int DoctorId { get; set; }
-        public DoctorModel? Doctor { get; set; }  // Cambiado de "Entrenador" a "Doctor"
+        public DoctorModel? Doctor { get; set; }  
 
-        [Display(Name = "Fecha de Cita")]
-        [Column(TypeName = "date")]
+        [ForeignKey("Clinica")]
+        [Display(Name = "Clinica")]
+        [Required(ErrorMessage = "Debe seleccionar una Clinica")]
+        public int clinicaId { get; set; }
+        public ClinicaModel? Clinica { get; set; }
+
+        [Display(Name = "Fecha y Hora de Cita")]
+        [DataType(DataType.DateTime)]
+        [DisplayFormat(ApplyFormatInEditMode = true, DataFormatString = "{0:yyyy-MM-ddTHH:mm}")]
         public DateTime FechaCita { get; set; }
 
         public string Motivo { get; set; }

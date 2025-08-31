@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "39+pLJWD5PI=",
+  "dgSpecHash": "3fBU8Pff0Es=",
   "success": true,
-  "projectFilePath": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\Examen Parcial1\\hospitalarioOcaña\\hospitalarioOcaña.csproj",
+  "projectFilePath": "C:\\Users\\SEVILLA\\Desktop\\UNIANDES\\Materias UNIANDES\\Aplicaciones web\\evaluacion parcial1 final\\tarea4veroOcaña\\hospitalarioOcaña\\hospitalarioOcaña.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\SEVILLA\\.nuget\\packages\\humanizer\\2.14.1\\humanizer.2.14.1.nupkg.sha512",
     "C:\\Users\\SEVILLA\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",

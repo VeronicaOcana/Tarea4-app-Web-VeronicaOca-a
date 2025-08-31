@@ -1,0 +1,43 @@
+﻿@model hospitalarioOcaña.Models.Entidades.EspecialidadModel
+
+@{
+    ViewData["Title"] = "Nueva Especialidad";
+}
+
+<h2>Crear Nueva Especialidad</h2>
+<hr />
+
+<form asp-action="Nuevo">
+    @Html.AntiForgeryToken()
+
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="form-group">
+        <label asp-for="tipoEspecialidad" class="control-label"></label>
+        <input asp-for="tipoEspecialidad" class="form-control" />
+        <span asp-validation-for="tipoEspecialidad" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="fechaGrado" class="control-label"></label>
+        <input asp-for="fechaGrado" type="datetime-local" class="form-control" />
+        <span asp-validation-for="fechaGrado" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="notaGrado" class="control-label"></label>
+        <input asp-for="notaGrado" class="form-control" />
+        <span asp-validation-for="notaGrado" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mt-3">
+        <button type="submit" class="btn btn-primary">Crear</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

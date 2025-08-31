@@ -47,13 +47,47 @@ namespace hospitalarioOcaña.Migrations
                     b.Property<int>("PacienId")
                         .HasColumnType("integer");
 
+                    b.Property<int>("clinicaId")
+                        .HasColumnType("integer");
+
                     b.HasKey("CitasId");
 
                     b.HasIndex("DoctorId");
 
                     b.HasIndex("PacienId");
 
-                    b.ToTable("Citas", (string)null);
+                    b.HasIndex("clinicaId");
+
+                    b.ToTable("Citas");
+                });
+
+            modelBuilder.Entity("hospitalarioOcaña.Models.Entidades.ClinicaModel", b =>
+                {
+                    b.Property<int>("clinicalId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("clinicalId"));
+
+                    b.Property<string>("direccion")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("email")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("nombreClinica")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("telefono")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("clinicalId");
+
+                    b.ToTable("Clinica");
                 });
 
             modelBuilder.Entity("hospitalarioOcaña.Models.Entidades.DoctorModel", b =>
@@ -69,11 +103,6 @@ namespace hospitalarioOcaña.Migrations
                         .HasMaxLength(50)
                         .HasColumnType("character varying(50)");
 
-                    b.Property<string>("Especialidad")
-                        .IsRequired()
-                        .HasMaxLength(100)
-                        .HasColumnType("character varying(100)");
-
                     b.Property<string>("Nombre")
                         .IsRequired()
                         .HasMaxLength(50)
@@ -84,9 +113,41 @@ namespace hospitalarioOcaña.Migrations
                         .HasMaxLength(15)
                         .HasColumnType("character varying(15)");
 
+                    b.Property<int>("especialidadId")
+                        .HasColumnType("integer");
+
                     b.HasKey("DoctorId");
 
-                    b.ToTable("Doctor", (string)null);
+                    b.HasIndex("especialidadId");
+
+                    b.ToTable("Doctor");
+                });
+
+            modelBuilder.Entity("hospitalarioOcaña.Models.Entidades.EspecialidadModel", b =>
+                {
+                    b.Property<int>("especialidadId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("especialidadId"));
+
+                    b.Property<DateTime>("fechaGrado")
+                        .HasColumnType("timestamp");
+
+                    b.Property<bool>("isDelete")
+                        .HasColumnType("boolean");
+
+                    b.Property<string>("notaGrado")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("tipoEspecialidad")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("especialidadId");
+
+                    b.ToTable("Especialidad");
                 });
 
             modelBuilder.Entity("hospitalarioOcaña.Models.Entidades.PacienteModel", b =>
@@ -117,13 +178,13 @@ namespace hospitalarioOcaña.Migrations
 
                     b.HasKey("PacienteId");
 
-                    b.ToTable("Paciente", (string)null);
+                    b.ToTable("Paciente");
                 });
 
             modelBuilder.Entity("hospitalarioOcaña.Models.Entidades.CitasModel", b =>
                 {
                     b.HasOne("hospitalarioOcaña.Models.Entidades.DoctorModel", "Doctor")
-                        .WithMany("Citas")
+                        .WithMany()
                         .HasForeignKey("DoctorId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
@@ -134,6 +195,14 @@ namespace hospitalarioOcaña.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
+                    b.HasOne("hospitalarioOcaña.Models.Entidades.ClinicaModel", "Clinica")
+                        .WithMany()
+                        .HasForeignKey("clinicaId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Clinica");
+
                     b.Navigation("Doctor");
 
                     b.Navigation("Paciente");
@@ -141,7 +210,13 @@ namespace hospitalarioOcaña.Migrations
 
             modelBuilder.Entity("hospitalarioOcaña.Models.Entidades.DoctorModel", b =>
                 {
-                    b.Navigation("Citas");
+                    b.HasOne("hospitalarioOcaña.Models.Entidades.EspecialidadModel", "Especialidad")
+                        .WithMany()
+                        .HasForeignKey("especialidadId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Especialidad");
                 });
 
             modelBuilder.Entity("hospitalarioOcaña.Models.Entidades.PacienteModel", b =>

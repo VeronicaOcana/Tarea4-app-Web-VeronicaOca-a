@@ -17,14 +17,13 @@ namespace hospitalarioOcaña.Models.Entidades
         [StringLength(50, ErrorMessage = "El apellido no puede exceder 50 caracteres")]
         public string Apellido { get; set; }
 
-        [Required(ErrorMessage = "El campo es obligatorio")]
-        [StringLength(100, ErrorMessage = "El campo no puede exceder 100 caracteres")]
-        public string Especialidad { get; set; }
-
         [Phone(ErrorMessage = "Formato de teléfono inválido")]
         [StringLength(15, ErrorMessage = "El teléfono no puede exceder 15 caracteres")]
         public string Telefono { get; set; }
 
-        public virtual ICollection<CitasModel> Citas { get; set; }
+        [ForeignKey("Especialidad")]
+        [Display(Name = "Especialidad")]
+        public int especialidadId { get; set; }
+        public EspecialidadModel? Especialidad { get; set; }
     }
 }

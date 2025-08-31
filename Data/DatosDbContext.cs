@@ -11,5 +11,7 @@ namespace hospitalarioOcaña.Data
         public DbSet<PacienteModel> Paciente { get; set; }
         public DbSet<DoctorModel> Doctor { get; set; }
         public DbSet<CitasModel> Citas { get; set; }
+        public DbSet<EspecialidadModel> Especialidad{ get; set; }
+        public DbSet<ClinicaModel> Clinica{ get; set; }
     }
 }

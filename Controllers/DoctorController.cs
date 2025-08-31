@@ -1,6 +1,7 @@
 ﻿using hospitalarioOcaña.Data;
 using hospitalarioOcaña.Models.Entidades;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 
 namespace hospitalarioOcaña.Controllers
@@ -17,17 +18,32 @@ namespace hospitalarioOcaña.Controllers
 
         public async Task<IActionResult> Index()
         {
-            var doctor = await _dbContext.Doctor.ToListAsync();
+            var doctor = await _dbContext.Doctor.Include(m=> m.Especialidad).ToListAsync();
             return View(doctor);
         }
 
 
         // Vista para CREAR nuevo 
-        public IActionResult Nuevo()
+        public async Task<IActionResult> Nuevo()
         {
-            return View();
-        }
+            try
+            {
+                var especialidad = await _dbContext.Especialidad.ToListAsync();
+                ViewBag.Especialidad = new SelectList(
+                    especialidad,
+                    "especialidadId",
+                    "tipoEspecialidad"
+                );
 
+                return View();
+            }
+            catch (Exception ex)
+            {
+                TempData["Error"] = "Error al cargar las membresías";
+                return RedirectToAction("Index");
+            }
+        }
+ 
 
         /// Metodo POST para CREAR nuevo cliente
         [HttpPost]
@@ -52,11 +68,15 @@ namespace hospitalarioOcaña.Controllers
                 return NotFound();
             }
 
-            var doctor = await _dbContext.Doctor.FindAsync(id);
+            var doctor = await _dbContext.Doctor.Include(m=>m.Especialidad).FirstOrDefaultAsync(m=>m.especialidadId==id);
             if (doctor == null)
             {
                 return NotFound();
             }
+
+            var especialidad = await _dbContext.Especialidad.ToListAsync();
+            ViewBag.Especialidad = new SelectList(especialidad, "especialidadId", "tipoEspecialidad", doctor.especialidadId);
+
             return View(doctor);
         }
 
@@ -83,7 +103,7 @@ namespace hospitalarioOcaña.Controllers
                     // Actualizar campos
                     doctorExistente.Nombre = doctor.Nombre;
                     doctorExistente.Apellido = doctor.Apellido;
-                    doctorExistente.Especialidad = doctor.Especialidad;
+                    doctorExistente.especialidadId = doctor.especialidadId;
                     doctorExistente.Telefono = doctor.Telefono;
 
                     await _dbContext.SaveChangesAsync();

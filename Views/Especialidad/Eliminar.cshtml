@@ -1,0 +1,23 @@
+﻿@model hospitalarioOcaña.Models.Entidades.EspecialidadModel
+
+@{
+    ViewData["Title"] = "Eliminar Especialidad";
+}
+
+<h2>Eliminar Especialidad</h2>
+<p>¿Está seguro que desea eliminar esta especialidad?</p>
+
+<div>
+    <p><strong>Tipo:</strong> @Model.tipoEspecialidad</p>
+    <p><strong>Fecha Grado:</strong> @Model.fechaGrado.ToString("dd/MM/yyyy")</p>
+    <p><strong>Nota:</strong> @Model.notaGrado</p>
+</div>
+
+<form asp-action="Eliminar" method="post">
+    <!-- Cambiado a "Eliminar" -->
+    <input type="hidden" asp-for="especialidadId" />
+    @Html.AntiForgeryToken() <!-- Agregar esto -->
+
+    <input type="submit" value="Eliminar" />
+    <a asp-action="Index">Cancelar</a>
+</form>

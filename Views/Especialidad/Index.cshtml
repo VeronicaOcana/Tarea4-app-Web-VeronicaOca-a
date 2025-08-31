@@ -1,0 +1,43 @@
+﻿@model IEnumerable<hospitalarioOcaña.Models.Entidades.EspecialidadModel>
+
+@{
+    ViewData["Title"] = "Especialidades- Lista de Especialidades";
+
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h1>Lista de Especialidades</h1>
+<p>
+    <a asp-action="Nuevo" class="btn btn-primary">Crear Especialidad</a>
+</p>
+
+<table class="table table-responsive table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>#</th>
+            <th>Tipo Especialidad</th>
+            <th>Fecha del Grado</th>
+            <th>Nota del Grado</th>
+            <th>Opciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @{
+            int i = 1;
+        }
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@i</td>
+                <td>@Html.DisplayFor(modelItem => item.tipoEspecialidad)</td>
+                <td>@Html.DisplayFor(modelItem => item.fechaGrado)</td>
+                <td>@Html.DisplayFor(modelItem => item.notaGrado)</td>
+                <td>
+                    <a asp-action="Editar" asp-route-id="@item.especialidadId" class="btn btn-outline-success">Editar</a>
+                    <a asp-action="Eliminar" asp-route-id="@item.especialidadId" class="btn btn-outline-danger">Eliminar</a>
+                </td>
+            </tr>
+            i++;
+        }
+    </tbody>
+
+</table>

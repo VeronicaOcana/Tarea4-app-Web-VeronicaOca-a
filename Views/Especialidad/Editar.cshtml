@@ -1,0 +1,33 @@
+﻿@model hospitalarioOcaña.Models.Entidades.EspecialidadModel
+
+@{
+    ViewData["Title"] = "Editar Especialidad";
+}
+
+<h2>Editar Especialidad</h2>
+
+<form asp-action="Editar">
+    <input type="hidden" asp-for="especialidadId" />
+
+    <div>
+        <label>Tipo Especialidad:</label><br>
+        <input asp-for="tipoEspecialidad" />
+        <span asp-validation-for="tipoEspecialidad"></span>
+    </div>
+
+    <div>
+        <label>Fecha Grado:</label><br>
+        <input asp-for="fechaGrado" type="datetime-local" />
+        <span asp-validation-for="fechaGrado"></span>
+    </div>
+
+    <div>
+        <label>Nota Grado:</label><br>
+        <input asp-for="notaGrado" />
+        <span asp-validation-for="notaGrado"></span>
+    </div>
+
+    <br>
+    <input type="submit" value="Guardar" />
+    <a asp-action="Index">Cancelar</a>
+</form>

@@ -28,8 +28,28 @@ build_property._RazorSourceGeneratorDebug =
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
+[C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Citas/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2l0YXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Citas/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2l0YXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Clinica/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpbmljYVxFZGl0YXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Clinica/Eliminar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpbmljYVxFbGltaW5hci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Clinica/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpbmljYVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Clinica/Nuevo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpbmljYVxOdWV2by5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Doctor/Editar.cshtml]
@@ -46,6 +66,22 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Doctor/Nuevo.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jdG9yXE51ZXZvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Especialidad/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXNwZWNpYWxpZGFkXEVkaXRhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Especialidad/Eliminar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXNwZWNpYWxpZGFkXEVsaW1pbmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Especialidad/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXNwZWNpYWxpZGFkXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Especialidad/Nuevo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXNwZWNpYWxpZGFkXE51ZXZvLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/SEVILLA/Desktop/UNIANDES/Materias UNIANDES/Aplicaciones web/evaluacion parcial1 final/tarea4veroOcaña/hospitalarioOcaña/Views/Home/Index.cshtml]
